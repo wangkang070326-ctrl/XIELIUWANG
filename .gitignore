@@ -1,0 +1,45 @@
+# ROS2 / colcon build artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.egg
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.env.local
+
+# Compiled model binaries (large)
+*.bin
+*.onnx
+*.trt
+*.engine
+
+# Archives / temp
+*.tar.gz
+*.zip
+*.tar
+
+# Node logs
+**/node_modules/
